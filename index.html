@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>知识学习网 - 专业学习资料分享平台</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">知识学习网</a></h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html"><i class="fas fa-home"></i> 首页</a></li>
+                    <li><a href="#categories"><i class="fas fa-th-large"></i> 分类</a></li>
+                    <li><a href="#resources"><i class="fas fa-book"></i> 资源</a></li>
+                    <li><a href="#about"><i class="fas fa-info-circle"></i> 关于我们</a></li>
+                    <li><a href="#contact"><i class="fas fa-envelope"></i> 联系我们</a></li>
+                </ul>
+            </nav>
+            <div class="user-section">
+                <a href="#login" class="btn btn-primary">登录</a>
+                <a href="#register" class="btn btn-secondary">注册</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 搜索栏 -->
+    <section class="search-section">
+        <div class="container">
+            <form class="search-form">
+                <input type="text" placeholder="搜索学习资料..." class="search-input">
+                <button type="submit" class="search-btn"><i class="fas fa-search"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 英雄区 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>探索知识的海洋</h2>
+                <p>专业的学习资料分享平台，为您提供优质的学习资源</p>
+                <div class="hero-buttons">
+                    <a href="#resources" class="btn btn-lg btn-primary">浏览资源</a>
+                    <a href="#categories" class="btn btn-lg btn-outline">查看分类</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 分类区 -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <h2 class="section-title">资源分类</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>编程开发</h3>
+                    <p>包含各种编程语言、框架和开发工具的学习资料</p>
+                    <a href="#" class="category-link">查看资源</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-brain"></i></div>
+                    <h3>人工智能</h3>
+                    <p>机器学习、深度学习、神经网络等AI相关资料</p>
+                    <a href="#" class="category-link">查看资源</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>数据分析</h3>
+                    <p>数据处理、可视化、统计分析等相关资料</p>
+                    <a href="#" class="category-link">查看资源</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>移动开发</h3>
+                    <p>iOS、Android、Flutter等移动应用开发资料</p>
+                    <a href="#" class="category-link">查看资源</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>设计创意</h3>
+                    <p>UI/UX设计、平面设计、创意设计等资料</p>
+                    <a href="#" class="category-link">查看资源</a>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>职场技能</h3>
+                    <p>办公软件、项目管理、沟通技巧等职场资料</p>
+                    <a href="#" class="category-link">查看资源</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 热门资源 -->
+    <section id="resources" class="resources">
+        <div class="container">
+            <h2 class="section-title">热门资源</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-img">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=programming%20coding%20tutorial%20book%20cover&image_size=square" alt="Python编程入门">
+                    </div>
+                    <div class="resource-content">
+                        <h3>Python编程入门</h3>
+                        <p>零基础学习Python编程，从入门到精通</p>
+                        <div class="resource-meta">
+                            <span><i class="fas fa-download"></i> 1.2k</span>
+                            <span><i class="fas fa-star"></i> 4.8</span>
+                        </div>
+                        <a href="#" class="resource-link">查看详情</a>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-img">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=machine%20learning%20artificial%20intelligence%20book%20cover&image_size=square" alt="机器学习实战">
+                    </div>
+                    <div class="resource-content">
+                        <h3>机器学习实战</h3>
+                        <p>基于Python的机器学习算法实现与应用</p>
+                        <div class="resource-meta">
+                            <span><i class="fas fa-download"></i> 890</span>
+                            <span><i class="fas fa-star"></i> 4.7</span>
+                        </div>
+                        <a href="#" class="resource-link">查看详情</a>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-img">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=web%20development%20html%20css%20javascript%20book%20cover&image_size=square" alt="Web前端开发">
+                    </div>
+                    <div class="resource-content">
+                        <h3>Web前端开发</h3>
+                        <p>HTML、CSS、JavaScript全栈开发教程</p>
+                        <div class="resource-meta">
+                            <span><i class="fas fa-download"></i> 1.5k</span>
+                            <span><i class="fas fa-star"></i> 4.9</span>
+                        </div>
+                        <a href="#" class="resource-link">查看详情</a>
+                    </div>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-img">
+                        <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=database%20sql%20data%20management%20book%20cover&image_size=square" alt="数据库原理与应用">
+                    </div>
+                    <div class="resource-content">
+                        <h3>数据库原理与应用</h3>
+                        <p>SQL数据库设计与管理实战指南</p>
+                        <div class="resource-meta">
+                            <span><i class="fas fa-download"></i> 750</span>
+                            <span><i class="fas fa-star"></i> 4.6</span>
+                        </div>
+                        <a href="#" class="resource-link">查看详情</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">关于我们</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>知识学习网是一个专业的学习资料分享平台，致力于为广大学习者提供高质量的学习资源。我们汇集了来自各行各业的专业资料，涵盖编程开发、人工智能、数据分析、移动开发、设计创意、职场技能等多个领域。</p>
+                    <p>我们的目标是打造一个全面、专业、易用的学习资料平台，帮助每一位学习者找到适合自己的学习资源，实现个人成长和职业发展。</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">1000+</span>
+                        <span class="stat-label">学习资源</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">50k+</span>
+                        <span class="stat-label">注册用户</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">100k+</span>
+                        <span class="stat-label">资源下载</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">用户满意度</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 友情链接 -->
+    <section class="links">
+        <div class="container">
+            <h2 class="section-title">友情链接</h2>
+            <div class="links-grid">
+                <a href="#" class="link-item">编程爱好者</a>
+                <a href="#" class="link-item">技术博客</a>
+                <a href="#" class="link-item">在线教育平台</a>
+                <a href="#" class="link-item">开发者社区</a>
+                <a href="#" class="link-item">学习资源分享</a>
+                <a href="#" class="link-item">技术论坛</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">联系我们</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>contact@zhishixuexi.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>400-123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>北京市海淀区中关村科技园区</span>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="邮箱" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="留言内容" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">提交留言</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>知识学习网</h3>
+                    <p>专业学习资料分享平台</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="#categories">分类</a></li>
+                        <li><a href="#resources">资源</a></li>
+                        <li><a href="#about">关于我们</a></li>
+                        <li><a href="#contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>关注我们</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 知识学习网. All rights reserved. 技术支持 by - 知识学习网 & GDMU</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
